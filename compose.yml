@@ -1,0 +1,9 @@
+services:
+ python_app:
+   container_name: hello_python_container
+   build: .
+   ports: 
+    - "2000:2000"
+   volumes: 
+    - ./:/app
+     
